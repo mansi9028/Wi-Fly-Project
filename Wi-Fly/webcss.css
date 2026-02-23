@@ -1,0 +1,384 @@
+body{
+    background-image: url(/254361.webp);
+background-size: cover;
+margin: 0px;
+background-repeat: no-repeat;
+
+
+
+}
+.heading{
+
+display: flex;
+
+}
+.a{
+
+    width: 50%;
+    height: 3vmax;
+display: flex;
+flex-direction: row;
+align-items: center;
+padding-left: 2vmax;
+font-size: 2vmax;
+font-weight: 1000;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+text-shadow: 0.2vmax 0.4vmax 0.6vmax rgb(255, 106, 0);
+
+
+}
+.a:active{
+    opacity: 1;
+}
+
+.b{
+    display: flex;
+    width: 50%;
+    justify-content: center;
+align-content: space-between;
+align-items: center;
+align-content: space-evenly;
+justify-content: space-evenly;
+font-size: 1.3vmax;
+font-weight: 700;
+font-family: Arial, Helvetica, sans-serif;
+color: rgb(69, 5, 76);
+position: relative;
+
+}
+a:active{
+    opacity: 0.5;
+}
+a{
+    color: rgb(69, 5, 76);
+    text-decoration: none;
+}
+
+a:hover{
+    color: black;
+}
+#hov{
+    color: rgb(5, 56, 119);
+}
+#hov:hover{
+    color: black;
+}
+
+
+.logo{
+    display: flex;
+flex-direction: column;
+height: 25vmax;
+width: 3vmax;
+justify-content: center;
+align-items: flex-end;
+justify-content: space-evenly;
+position: fixed;
+margin-left: 95.4vw;
+margin-top: 8vw;
+
+
+
+}
+ 
+.wp{
+width: 2.5vmax;
+}
+
+.ins{
+    width: 2.5vmax;
+}
+
+.fb{
+    width: 2.5vmax;
+}
+
+.tw{
+    width: 2.5vmax;
+}
+
+h1{
+   font-weight: bolder;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   margin-top: 10vw;
+   font-size: 4vmax;
+   margin-left: 3vw;
+   width: 45vmax;
+
+
+}
+
+h3{
+    font-family: cursive;
+   position: relative;
+   width: 45vmax;
+   margin-left: 3vw;
+   font-size: 1.3vmax;
+}
+
+.button1{
+    margin-left: 3vw;
+ width: 11vw;
+ height: 3vw;
+font-size: 1.5vw;
+border-radius: 0.5vw;
+background-color: black;
+color: white;
+border: none;
+position: relative;
+margin-top: 4vw;
+
+
+}
+
+.button1:hover{
+    color: black;
+    background-color: white;
+border: 0.25vw solid black;
+
+
+
+
+}
+.button1:active{
+    opacity: 0.6;
+}
+
+footer{
+    
+    height: 12.2vw;
+    position: relative;
+    margin-top: 8.5vw;
+
+   
+    
+}
+
+.choose{
+    font-size: 1.3vw;
+    width: 23vw;
+    border: none;
+    height: 2vw;
+    display: flex;
+width: 25vw;
+justify-content: space-evenly;
+color: white;
+}
+.details{
+
+    height: 4vw;
+    display: flex;
+    position: relative;
+    margin-top: 1.2vw;
+
+}
+.from{
+
+    width: 25%;
+  position: relative;
+  padding-left: 1vw;
+    font-size: 1.3vw;
+color: white;
+}
+.to{
+
+    width: 25%;
+    position: relative;
+    padding-left: 1vw;
+      font-size: 1.3vw;
+color: white;
+}
+.depart{
+    width: 15%;
+    position: relative;
+    padding-left: 1vw;
+      font-size: 1.3vw;
+color: white;
+}
+.return{
+    width: 15%;
+    position: relative;
+    padding-left: 1vw;
+      font-size: 1.3vw;
+      color: rgb(255, 255, 255);
+     
+}
+.class{
+
+    width: 10%;
+    position: relative;
+    padding-left: 1vw;
+      font-size: 1.3vw;
+color: white;
+}
+.person{
+
+    width: 10%;
+    position: relative;
+    padding-left: 1vw;
+      font-size: 1.3vw;
+      color: rgb(255, 255, 255);
+}
+
+#fro{
+    width: 23vw;
+   border: none;
+   height: 2vw;
+background-color: initial;
+font-size: 1.5vw;
+font-style: oblique;
+border: 0.1vw solid rgb(255, 255, 255);
+border-radius: 0.4vw;
+
+
+}
+#to{
+    width: 23vw;
+   border: none;
+   height: 2vw;
+background-color: initial;
+font-size: 1.5vw;
+font-style: oblique;
+border: 0.1vw solid rgb(255, 255, 255);
+border-radius: 0.4vw;
+}
+
+#dt{
+    width: 12vw;
+    border: none;
+    height: 2vw;
+ background-color: initial;
+ font-size: 1.2vw;
+ font-style: oblique;
+ border: 0.1vw solid rgb(255, 255, 255);
+ border-radius: 0.4vw;
+}
+
+#ar{
+    width: 12vw;
+    border: none;
+    height: 2vw;
+ background-color: initial;
+ font-size: 1.2vw;
+ font-style: oblique;
+ border: 0.1vw solid rgb(255, 255, 255);
+ border-radius: 0.4vw;
+}
+
+#cla{
+
+    width: 8vw;
+    border: none;
+    height: 2vw;
+ background-color: initial;
+ font-size: 1.2vw;
+ font-style: oblique;
+ border: 0.1vw solid rgb(255, 255, 255);
+ border-radius: 0.4vw;
+}
+
+#pr{
+    width: 8vw;
+    border: none;
+    height: 2vw;
+    background-color: initial;
+ font-size: 1.2vw;
+ border: 0.1vw solid rgb(255, 255, 255);
+ font-style: oblique;
+ border-radius: 0.4vw;
+}
+
+
+
+nav{
+   
+    height: 6vw;
+    position: relative;
+ margin-top: 1.5vw;
+display: flex;
+color: rgb(255, 255, 255);
+}
+
+.hii{
+ 
+    width: 50%;
+    height: 100%;
+    display: flex;
+    
+}
+.hello{
+
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+ align-items: center;
+ position: relative;
+ padding-right: 2vw;
+}
+.bye{
+  
+    width: 50%;
+}
+.tata{
+
+  width: 50%;
+}
+
+.hh{
+
+    height: 50%;
+    position: relative;
+    padding-left: 1vw;
+      font-size: 1.3vw;
+      display: flex;
+align-items: center;
+    
+}
+.kk{
+
+    height: 50%;
+    position: relative;
+    padding-left: 1vw;
+      font-size: 1.3vw;
+      display: flex;
+align-items: center;
+}
+
+.tata{
+    position: relative;
+    padding-left: 1vw;
+      font-size: 1.3vw;
+   padding-top: 0.65vw;
+
+}
+
+.sea{
+    width: 20vw;
+height: 3.5vw;
+font-size: 1.6vw;
+border: none;
+border-radius: 0.4vw;
+background-color: purple;
+color: white;
+
+}
+
+.sea:hover{
+    color: purple;
+    background-color: white;
+  border: 0.25vw solid purple;
+}
+
+.sea:active{
+    opacity: 0.5;
+}
+
+#fro::placeholder{
+    color: rgb(255, 255, 255);
+}
+
+#to::placeholder{
+    color: white;
+}
+
